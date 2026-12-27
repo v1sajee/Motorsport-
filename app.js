@@ -26,7 +26,8 @@ function imagePath(item){
 
   return `./${item.type}-${n}.webp`;
 }
- const q=$("#catalogSearch").value.trim().toLowerCase(), type=$("#catalogType").value, cls=$("#catalogClass").value;
+function renderCatalog(){
+   const q=$("#catalogSearch").value.trim().toLowerCase(), type=$("#catalogType").value, cls=$("#catalogClass").value;
  const list=catalog.filter(x=>(type==="all"||x.type===type)&&(!q||x.name.toLowerCase().includes(q))&&(cls==="all"||categoryFor(x)===cls));
  $("#catalogCount").textContent=`${list.length} MODELOS`;
  $("#catalogGrid").innerHTML=list.map(item=>{const src=imagePath(item);return `<article class="vehicle-card"><img src="${src}" alt="${esc(item.name)}" loading="lazy" onerror="this.outerHTML='<div class=&quot;placeholder&quot;>MOTORSPORT</div>'"><h3>${esc(item.name)}</h3><p>${esc(item.desc||"Modelo de catálogo MOTORSPORT.")}</p><div class="meta"><span>${categoryFor(item)}</span><span>${esc(item.price||"Consultar")}</span></div><button class="btn small request-buy" data-name="${esc(item.name)}" data-type="${esc(item.type)}">SOLICITAR COMPRA</button></article>`}).join("")||'<p class="muted">No hay modelos que coincidan con la búsqueda.</p>';
