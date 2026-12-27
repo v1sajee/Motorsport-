@@ -3,9 +3,7 @@
 const SUPABASE_URL = "https://bszpcwlzogvkylnlropb.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_0xqIh6YsAja_6mAh9QclbA_BwYoRQwg";
 
-const { createClient } = await import(
-  "https://esm.sh/@supabase/supabase-js@2"
-);
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
 const $ = (s) => document.querySelector(s);
