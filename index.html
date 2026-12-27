@@ -213,7 +213,7 @@ async function loadAdminPanel(){
  if(pilots.error){adminMessage('Error al cargar pilotos: '+pilots.error.message);document.getElementById('pilotsTable').innerHTML='<div class="admin-empty">No se pudo cargar la lista.</div>';}
  else{
   const rows=pilots.data||[];document.getElementById('statPilots').textContent=rows.length;
-  document.getElementById('pilotsTable').innerHTML=adminTable(rows,['PILOTO','ROL','SALDO','ACCIONES'],r=>`<tr><td>${esc(r.pilot_name)}</td><td><span class="admin-pill">${esc(r.pilot_role)}</span></td><td><b>${Number(r.rp_balance)||0} RP</b></td><td><div class="admin-actions"><button class="admin-action" data-pilot="${esc(r.pilot_id)}" data-amount="add">+ RP</button><button class="admin-action reject" data-pilot="${esc(r.pilot_id)}" data-amount="subtract">− RP</button></div></td></tr>`);
+  document.getElementById('pilotsTable').innerHTML=adminTable(rows,['PILOTO','ROL','SALDO','ACCIONES'],r=>`<tr><td>${esc(r.pilot_name)}</td><td><span class="admin-pill">${esc(r.pilot_role)}</span></td><td><b>${Number(r.rp_balance)||0} RP</b></td><td><div class="admin-actions"><button class="admin-action" data-rename-pilot="${esc(r.pilot_id)}" data-current-name="${esc(r.pilot_name)}">EDITAR NOMBRE</button><button class="admin-action" data-pilot="${esc(r.pilot_id)}" data-amount="add">+ RP</button><button class="admin-action reject" data-pilot="${esc(r.pilot_id)}" data-amount="subtract">− RP</button></div></td></tr>`);
  }
  if(purchases.error){adminMessage('Error al cargar compras: '+purchases.error.message);document.getElementById('purchasesTable').innerHTML='<div class="admin-empty">No se pudieron cargar las compras.</div>';}
  else{
@@ -226,6 +226,18 @@ async function loadAdminPanel(){
   document.getElementById('customTable').innerHTML=adminTable(rows,['PILOTO','VEHÍCULO','TEMA','ESTADO','PRECIO','ACCIONES'],r=>`<tr><td>${esc(r.pilot_name)}</td><td>${esc(r.vehicle_description)}</td><td>${esc(r.theme)}</td><td>${esc(r.request_status)}</td><td>${r.proposed_price_rp==null?'—':Number(r.proposed_price_rp)+' RP'}</td><td>${r.request_status==='pending'?`<div class="admin-actions"><button class="admin-action approve" data-custom="${esc(r.request_id)}" data-decision="approve">APROBAR</button><button class="admin-action reject" data-custom="${esc(r.request_id)}" data-decision="reject">RECHAZAR</button></div>`:'—'}</td></tr>`);
  }
  adminMessage('Datos actualizados.');
+}
+async function renamePilot(userId,currentName){
+ const nextName=prompt('Nuevo nombre del piloto:',currentName||'');
+ if(nextName===null)return;
+ const clean=nextName.trim();
+ if(!clean){alert('El nombre no puede quedar vacío.');return;}
+ if(clean.length>40){alert('El nombre debe tener máximo 40 caracteres.');return;}
+ if(clean===currentName){adminMessage('El nombre no tuvo cambios.');return;}
+ const {data,error}=await db.rpc('admin_update_pilot_name',{p_user_id:userId,p_display_name:clean});
+ if(error){adminMessage('No se pudo cambiar el nombre: '+error.message);return;}
+ if(data?.success===false){adminMessage(data.message||'No se pudo cambiar el nombre.');return;}
+ adminMessage('Nombre actualizado correctamente.');await loadAdminPanel();
 }
 async function managePilotRp(userId,mode){
  const amountRaw=prompt(mode==='add'?'¿Cuántos RP deseas sumar?':'¿Cuántos RP deseas descontar?');
@@ -261,6 +273,7 @@ document.querySelectorAll('[data-admin-tab]').forEach(btn=>btn.addEventListener(
 }));
 document.getElementById('adminRefresh').addEventListener('click',loadAdminPanel);
 document.getElementById('adminPanel').addEventListener('click',e=>{
+ const rename=e.target.closest('[data-rename-pilot]');if(rename){renamePilot(rename.dataset.renamePilot,rename.dataset.currentName);return;}
  const p=e.target.closest('[data-pilot]');if(p){managePilotRp(p.dataset.pilot,p.dataset.amount);return;}
  const buy=e.target.closest('[data-purchase]');if(buy){decidePurchase(buy.dataset.purchase,buy.dataset.decision);return;}
  const custom=e.target.closest('[data-custom]');if(custom){decideCustomization(custom.dataset.custom,custom.dataset.decision);}
