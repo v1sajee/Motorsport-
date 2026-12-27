@@ -1,0 +1,23 @@
+MOTORSPORT — reconstrucción
+
+ARCHIVOS
+- index.html: estructura de la web.
+- styles.css: diseño adaptable a móvil y escritorio.
+- app.js: inicio de sesión, catálogo, billetera, solicitudes, ranking y administración.
+- motorsport_setup.sql: tablas/políticas/trigger necesarios.
+- catalog.json: conservar el archivo actual del repositorio (126 modelos).
+
+ANTES DE PUBLICAR
+1. No borres la web actual.
+2. En GitHub, crea una rama nueva llamada rebuild-preview.
+3. Sube estos cuatro archivos a la raíz de esa rama.
+4. Conserva el catalog.json actual sin reemplazarlo.
+5. Ejecuta motorsport_setup.sql en Supabase SQL Editor.
+6. Verifica la web de prueba antes de fusionar a main.
+
+IMPORTANTE
+- app.js contiene únicamente la clave pública publishable de Supabase. Nunca agregues una service_role key.
+- Las solicitudes de compra registran el pedido; la aprobación no añade automáticamente el artículo al garaje ni descuenta RP. Ese flujo de entrega/cobro debe definirse y programarse después de validar el inventario y las reglas de compra.
+- El panel de temporada muestra SEASON 001 — THE FIRST GRID, enero a junio de 2027.
+- El cambio de nombre de integrante se limita al nombre visible.
+- Los modelos sin imagen correspondiente muestran un marcador en vez de una imagen rota.
