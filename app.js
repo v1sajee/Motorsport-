@@ -26,7 +26,13 @@ function imagePath(item){
 
   return `./${item.type}-${n}.webp`;
 }
-function renderCatalog(){
+function categoryFor(item){
+  return item?.category || (
+    item?.type==="helmet" ? "CASCO" :
+    item?.type==="bike" ? "SPORT BIKE" :
+    item?.type==="car" ? "CLASSIC CAR" : "OTROS"
+  );
+}function renderCatalog(){
    const q=$("#catalogSearch").value.trim().toLowerCase(), type=$("#catalogType").value, cls=$("#catalogClass").value;
  const list=catalog.filter(x=>(type==="all"||x.type===type)&&(!q||x.name.toLowerCase().includes(q))&&(cls==="all"||categoryFor(x)===cls));
  $("#catalogCount").textContent=`${list.length} MODELOS`;
