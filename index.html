@@ -18,6 +18,11 @@
 .note{border:1px dashed #43536b;border-radius:10px;padding:14px;color:var(--muted);font-size:.85rem;line-height:1.5;margin-top:16px}.featuregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--panel)}.feature h3{margin:0 0 8px}.feature p{margin:0;color:var(--muted);font-size:.85rem;line-height:1.5}.footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.8rem;margin-top:42px}.footer strong{color:white;letter-spacing:.2em}
 .modal{position:fixed;inset:0;background:#000b;display:none;place-items:center;z-index:40;padding:18px}.modal.open{display:grid}.modalbox{max-width:440px;width:100%;background:#121a26;border:1px solid #315b91;border-radius:14px;padding:22px}.modalbox h3{margin-top:0}.modalbox p{color:var(--muted);line-height:1.5}.modalactions{display:flex;gap:8px;flex-wrap:wrap}.secondary{background:transparent;border:1px solid var(--line);color:white;padding:10px 14px;border-radius:8px;cursor:pointer}.authbtn{border:1px solid #286bc1;background:#152b4a;color:#fff;padding:9px 12px;border-radius:8px;cursor:pointer;font-size:.8rem}.authstatus{font-size:.75rem;color:var(--muted);max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.field{width:100%;margin:7px 0;padding:11px;border-radius:8px;border:1px solid var(--line);background:#080d15;color:white}.authmsg{font-size:.82rem;color:#9fbbe3;min-height:20px}
 @media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.navlinks{display:none}.hero{grid-template-columns:1fr}.hero img{max-height:200px;mask-image:linear-gradient(180deg,#000,transparent)}}@media(max-width:620px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.photo{height:135px}.details{padding:10px}.hero-copy{padding:24px}.featuregrid{grid-template-columns:1fr}.brand{font-size:1rem}.nav{height:62px}.navright button{padding:7px 9px}.section-head h2{font-size:1.25rem}}
+
+.admin-shell{display:none;margin:34px 0 48px;padding:20px;border:1px solid #315b91;border-radius:16px;background:linear-gradient(145deg,#111b2a,#090e16)}
+.admin-shell.visible{display:block}.admin-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}.admin-head h2{margin:0;font-style:italic}.admin-head p{margin:5px 0 0;color:var(--muted);font-size:.82rem}.admin-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.admin-tabs button,.admin-action{border:1px solid var(--line);background:#101a29;color:#fff;padding:9px 12px;border-radius:8px;cursor:pointer}.admin-tabs button.active{border-color:var(--blue);background:#176bff2b}.admin-view{display:none}.admin-view.active{display:block}.admin-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}.admin-stat{background:#0a111c;border:1px solid var(--line);border-radius:10px;padding:14px}.admin-stat b{display:block;font-size:1.45rem;color:#75adff}.admin-stat span{font-size:.75rem;color:var(--muted)}.admin-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}.admin-table{width:100%;border-collapse:collapse;min-width:650px;font-size:.82rem}.admin-table th,.admin-table td{padding:11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}.admin-table th{color:#8ebaff;background:#0a111c}.admin-table tr:last-child td{border-bottom:0}.admin-actions{display:flex;gap:6px;flex-wrap:wrap}.admin-action.approve{border-color:#267b56;background:#103322}.admin-action.reject{border-color:#8c3540;background:#35151c}.admin-action:disabled{opacity:.5;cursor:wait}.admin-msg{color:#9fbbe3;font-size:.82rem;min-height:22px;margin:10px 0}.admin-empty{padding:18px;color:var(--muted);text-align:center}.admin-form{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.admin-form input{min-width:180px;flex:1;background:#080d15;color:white;border:1px solid var(--line);border-radius:8px;padding:10px}.admin-form button{background:var(--blue);color:white;border:0;border-radius:8px;padding:10px 14px;font-weight:bold;cursor:pointer}.admin-sub{color:var(--muted);font-size:.78rem;line-height:1.5}.admin-pill{font-size:.7rem;border:1px solid var(--line);padding:4px 7px;border-radius:20px;color:#cbd6e5}
+@media(max-width:620px){.admin-shell{padding:13px}.admin-stats{grid-template-columns:1fr}.admin-head h2{font-size:1.25rem}}
+
 </style>
 </head>
 <body>
@@ -42,6 +47,17 @@
 <article class="feature"><h3>150 RP — SPORT BIKE</h3><p data-i="sport">Motocicletas deportivas seleccionadas.</p></article>
 <article class="feature"><h3>250 RP / 300 RP</h3><p data-i="super">SUPERCAR: 250 RP · HYPER BIKE: 300 RP.</p></article></div>
 <div class="note" data-i="purchaseNote">Para solicitar un artículo, pulsa “Solicitar”. Se preparará un mensaje para administración. La compra solo se confirma cuando la administradora verifica tu saldo y registra el artículo en tu garaje. Los RP son puntos virtuales sin valor monetario real.</div></section>
+
+<section class="admin-shell" id="adminPanel" aria-hidden="true">
+ <div class="admin-head"><div><div class="eyebrow">CONTROL ROOM / PRIVATE ACCESS</div><h2>🏁 ADMINISTRATION PANEL</h2><p>Panel privado de MOTORSPORT. Solo visible para cuentas con rol admin.</p></div><button class="admin-action" id="adminRefresh">↻ ACTUALIZAR DATOS</button></div>
+ <div class="admin-stats"><div class="admin-stat"><b id="statPilots">—</b><span>PILOTOS REGISTRADOS</span></div><div class="admin-stat"><b id="statPurchases">—</b><span>COMPRAS PENDIENTES</span></div><div class="admin-stat"><b id="statCustom">—</b><span>PERSONALIZACIONES PENDIENTES</span></div></div>
+ <div class="admin-tabs"><button class="active" data-admin-tab="pilots">PILOTS / RP</button><button data-admin-tab="purchases">PURCHASES</button><button data-admin-tab="customizations">CUSTOMIZATIONS</button></div>
+ <div class="admin-view active" id="adminPilots"><h3>PILOT MANAGEMENT</h3><p class="admin-sub">Selecciona un piloto para sumar o descontar RACE POINTS. Cada movimiento queda registrado.</p><div class="admin-table-wrap" id="pilotsTable"><div class="admin-empty">Cargando pilotos…</div></div></div>
+ <div class="admin-view" id="adminPurchases"><h3>PURCHASE REQUESTS</h3><p class="admin-sub">Al aprobar, el sistema descuenta el precio actual del catálogo y agrega el artículo al garaje del piloto.</p><div class="admin-table-wrap" id="purchasesTable"><div class="admin-empty">Cargando solicitudes…</div></div></div>
+ <div class="admin-view" id="adminCustomizations"><h3>CUSTOMIZATION REQUESTS</h3><p class="admin-sub">Al aprobar se guarda el precio propuesto. La entrega del diseño/vehículo personalizado todavía se coordina por separado.</p><div class="admin-table-wrap" id="customTable"><div class="admin-empty">Cargando solicitudes…</div></div></div>
+ <p class="admin-msg" id="adminMessage" aria-live="polite"></p>
+</section>
+
 </main>
 <footer class="footer"><div class="wrap"><strong>MOTORSPORT</strong> — MORE THAN A GAME, A LIFESTYLE.<br><br><span data-i="footer">Catálogo comunitario no oficial. Los nombres de fabricantes se usan únicamente para identificar modelos; MOTORSPORT no está afiliado a sus marcas.</span></div></footer>
 <div class="modal" id="modal"><div class="modalbox"><h3 id="modalTitle">Solicitud de artículo</h3><p id="modalText"></p><div class="modalactions"><button class="cta" id="copyBtn">Copiar solicitud</button><button class="secondary" id="closeBtn">Cerrar</button></div></div></div>
@@ -167,6 +183,89 @@ async function currentUser(){
  catch(e){console.error(e);return null;}
 }
 function authNotice(message){document.getElementById('authMessage').textContent=message;}
+
+let isAdmin=false;
+const adminMessage=(m)=>{const el=document.getElementById('adminMessage');if(el)el.textContent=m||'';};
+const esc=(v)=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function adminTable(rows,headers,renderRow){
+ if(!rows?.length)return '<div class="admin-empty">No hay registros para mostrar.</div>';
+ return `<table class="admin-table"><thead><tr>${headers.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(renderRow).join('')}</tbody></table>`;
+}
+async function verifyAdmin(user){
+ isAdmin=false;
+ const panel=document.getElementById('adminPanel');
+ panel.classList.remove('visible');panel.setAttribute('aria-hidden','true');
+ if(!db||!user)return false;
+ try{
+  const {data,error}=await db.from('profiles').select('role').eq('user_id',user.id).maybeSingle();
+  if(error){console.warn('No se pudo verificar el rol:',error.message);return false;}
+  isAdmin=data?.role==='admin';
+  if(isAdmin){panel.classList.add('visible');panel.setAttribute('aria-hidden','false');await loadAdminPanel();}
+  return isAdmin;
+ }catch(e){console.error(e);return false;}
+}
+async function loadAdminPanel(){
+ if(!isAdmin||!db)return;
+ adminMessage('Actualizando información…');
+ const [pilots,purchases,customs]=await Promise.all([
+  db.rpc('admin_list_pilots'),db.rpc('admin_list_purchase_requests'),db.rpc('admin_list_customization_requests')
+ ]);
+ if(pilots.error){adminMessage('Error al cargar pilotos: '+pilots.error.message);document.getElementById('pilotsTable').innerHTML='<div class="admin-empty">No se pudo cargar la lista.</div>';}
+ else{
+  const rows=pilots.data||[];document.getElementById('statPilots').textContent=rows.length;
+  document.getElementById('pilotsTable').innerHTML=adminTable(rows,['PILOTO','ROL','SALDO','ACCIONES'],r=>`<tr><td>${esc(r.pilot_name)}</td><td><span class="admin-pill">${esc(r.pilot_role)}</span></td><td><b>${Number(r.rp_balance)||0} RP</b></td><td><div class="admin-actions"><button class="admin-action" data-pilot="${esc(r.pilot_id)}" data-amount="add">+ RP</button><button class="admin-action reject" data-pilot="${esc(r.pilot_id)}" data-amount="subtract">− RP</button></div></td></tr>`);
+ }
+ if(purchases.error){adminMessage('Error al cargar compras: '+purchases.error.message);document.getElementById('purchasesTable').innerHTML='<div class="admin-empty">No se pudieron cargar las compras.</div>';}
+ else{
+  const rows=purchases.data||[];document.getElementById('statPurchases').textContent=rows.filter(r=>r.request_status==='pending').length;
+  document.getElementById('purchasesTable').innerHTML=adminTable(rows,['PILOTO','ARTÍCULO','PRECIO','ESTADO','ACCIONES'],r=>`<tr><td>${esc(r.pilot_name)}</td><td>${esc(r.vehicle_name)}</td><td>${Number(r.price_rp)||0} RP</td><td>${esc(r.request_status)}</td><td>${r.request_status==='pending'?`<div class="admin-actions"><button class="admin-action approve" data-purchase="${esc(r.request_id)}" data-decision="approve">APROBAR</button><button class="admin-action reject" data-purchase="${esc(r.request_id)}" data-decision="reject">RECHAZAR</button></div>`:'—'}</td></tr>`);
+ }
+ if(customs.error){adminMessage('Error al cargar personalizaciones: '+customs.error.message);document.getElementById('customTable').innerHTML='<div class="admin-empty">No se pudieron cargar las solicitudes.</div>';}
+ else{
+  const rows=customs.data||[];document.getElementById('statCustom').textContent=rows.filter(r=>r.request_status==='pending').length;
+  document.getElementById('customTable').innerHTML=adminTable(rows,['PILOTO','VEHÍCULO','TEMA','ESTADO','PRECIO','ACCIONES'],r=>`<tr><td>${esc(r.pilot_name)}</td><td>${esc(r.vehicle_description)}</td><td>${esc(r.theme)}</td><td>${esc(r.request_status)}</td><td>${r.proposed_price_rp==null?'—':Number(r.proposed_price_rp)+' RP'}</td><td>${r.request_status==='pending'?`<div class="admin-actions"><button class="admin-action approve" data-custom="${esc(r.request_id)}" data-decision="approve">APROBAR</button><button class="admin-action reject" data-custom="${esc(r.request_id)}" data-decision="reject">RECHAZAR</button></div>`:'—'}</td></tr>`);
+ }
+ adminMessage('Datos actualizados.');
+}
+async function managePilotRp(userId,mode){
+ const amountRaw=prompt(mode==='add'?'¿Cuántos RP deseas sumar?':'¿Cuántos RP deseas descontar?');
+ if(amountRaw===null)return;const amount=Math.floor(Number(amountRaw));
+ if(!Number.isFinite(amount)||amount<=0){alert('Escribe una cantidad entera mayor que cero.');return;}
+ const reason=prompt('Motivo del movimiento (ej. recompensa de dinámica):');if(reason===null)return;
+ const {data,error}=await db.rpc('admin_add_rp',{p_user_id:userId,p_amount:mode==='add'?amount:-amount,p_reason:reason.trim()});
+ if(error){adminMessage('No se pudo modificar el saldo: '+error.message);return;}
+ adminMessage(`Movimiento registrado. Nuevo saldo: ${data?.new_balance??'—'} RP.`);await loadAdminPanel();
+}
+async function decidePurchase(id,decision){
+ const fn=decision==='approve'?'admin_approve_purchase':'admin_reject_purchase';
+ const {data,error}=await db.rpc(fn,{p_request_id:id});
+ if(error){adminMessage('No se pudo procesar la compra: '+error.message);return;}
+ if(data?.success===false){adminMessage(data.message||'No se pudo aprobar la compra.');return;}
+ adminMessage(data?.message||'Solicitud procesada.');await loadAdminPanel();
+}
+async function decideCustomization(id,decision){
+ let args={p_request_id:id},fn='admin_reject_customization';
+ if(decision==='approve'){
+  const priceRaw=prompt('Indica el precio de esta personalización en RP:');if(priceRaw===null)return;
+  const price=Math.floor(Number(priceRaw));if(!Number.isFinite(price)||price<0){alert('Escribe un precio válido (0 o más).');return;}
+  fn='admin_approve_customization';args.p_price_rp=price;
+ }
+ const {data,error}=await db.rpc(fn,args);
+ if(error){adminMessage('No se pudo procesar la personalización: '+error.message);return;}
+ adminMessage(data?.message||'Solicitud procesada.');await loadAdminPanel();
+}
+document.querySelectorAll('[data-admin-tab]').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('[data-admin-tab]').forEach(b=>b.classList.toggle('active',b===btn));
+ document.querySelectorAll('.admin-view').forEach(v=>v.classList.remove('active'));
+ const target={pilots:'adminPilots',purchases:'adminPurchases',customizations:'adminCustomizations'}[btn.dataset.adminTab];document.getElementById(target).classList.add('active');
+}));
+document.getElementById('adminRefresh').addEventListener('click',loadAdminPanel);
+document.getElementById('adminPanel').addEventListener('click',e=>{
+ const p=e.target.closest('[data-pilot]');if(p){managePilotRp(p.dataset.pilot,p.dataset.amount);return;}
+ const buy=e.target.closest('[data-purchase]');if(buy){decidePurchase(buy.dataset.purchase,buy.dataset.decision);return;}
+ const custom=e.target.closest('[data-custom]');if(custom){decideCustomization(custom.dataset.custom,custom.dataset.decision);}
+});
+
 async function refreshAuth(){
  if(!db){
   document.getElementById('authStatus').textContent='CONFIGURAR';
@@ -181,6 +280,7 @@ async function refreshAuth(){
  document.getElementById('signOutBtn').style.display=user?'inline-block':'none';
  document.getElementById('signInBtn').style.display=user?'none':'inline-block';
  document.getElementById('signUpBtn').style.display=user?'none':'inline-block';
+ await verifyAdmin(user);
 }
 document.getElementById('authOpen').onclick=()=>{document.getElementById('authModal').classList.add('open');refreshAuth();};
 document.getElementById('authClose').onclick=()=>document.getElementById('authModal').classList.remove('open');
