@@ -1,0 +1,1010 @@
+[
+  {
+    "name": "Dodge Charger R/T 1970",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 0
+  },
+  {
+    "name": "Mazda RX-7 1993",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 1
+  },
+  {
+    "name": "Honda Civic 1995",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 2
+  },
+  {
+    "name": "Chevrolet Chevelle SS 1970",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 3
+  },
+  {
+    "name": "Buick Grand National GNX 1987",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 4
+  },
+  {
+    "name": "F-Bomb Camaro 1973",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 5
+  },
+  {
+    "name": "Dodge Charger Daytona 1969",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 6
+  },
+  {
+    "name": "Dodge Challenger SRT8",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 7
+  },
+  {
+    "name": "Dodge Charger SRT Hellcat 2015",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 8
+  },
+  {
+    "name": "Dodge Ice Charger 1968",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 9
+  },
+  {
+    "name": "Dodge Charger 1968 motor central",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 10
+  },
+  {
+    "name": "Plymouth Road Runner 1970",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 11
+  },
+  {
+    "name": "Mitsubishi Eclipse RS 1995",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 12
+  },
+  {
+    "name": "Toyota Supra Turbo 1994",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 13
+  },
+  {
+    "name": "Ford F-150 Lightning",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 14
+  },
+  {
+    "name": "Mitsubishi Lancer Evo VII 2002",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 15
+  },
+  {
+    "name": "Nissan Skyline GT-R R34 1999",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 16
+  },
+  {
+    "name": "Subaru Impreza WRX STI 2008",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 17
+  },
+  {
+    "name": "Nissan GT-R R35 2009",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 18
+  },
+  {
+    "name": "Ford Escort RS1600 1970",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 19
+  },
+  {
+    "name": "Nissan 240SX 1995",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 20
+  },
+  {
+    "name": "Jensen Interceptor 1971",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 21
+  },
+  {
+    "name": "Chevrolet Corvette Stingray 1966",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 22
+  },
+  {
+    "name": "Local Motors Rally Fighter",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 23
+  },
+  {
+    "name": "Acura Integra Type R 1996",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 24
+  },
+  {
+    "name": "Acura NSX 2002",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 25
+  },
+  {
+    "name": "Ford GT40 1966",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 26
+  },
+  {
+    "name": "Alfa Romeo Giulietta",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 27
+  },
+  {
+    "name": "Mitsubishi Eclipse Spyder 2003",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 28
+  },
+  {
+    "name": "Chevrolet Camaro SS 1967",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 29
+  },
+  {
+    "name": "Lamborghini Murciélago LP640",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 30
+  },
+  {
+    "name": "Bugatti Veyron 16.4",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 31
+  },
+  {
+    "name": "Jeep Wrangler",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 32
+  },
+  {
+    "name": "Ford Mustang 1969",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 33
+  },
+  {
+    "name": "Koenigsegg CCXR",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 34
+  },
+  {
+    "name": "Ripsaw EV2",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 35
+  },
+  {
+    "name": "Mazda RX-7 Veilside Fortune 1997",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 36
+  },
+  {
+    "name": "Nissan Silvia S15",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 37
+  },
+  {
+    "name": "Toyota GR Supra 2020",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 38
+  },
+  {
+    "name": "Lexus LFA",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 39
+  },
+  {
+    "name": "Porsche 911 Carrera 2011",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 40
+  },
+  {
+    "name": "Honda S2000 2000 rosado de Suki",
+    "type": "car",
+    "category": "AUTO",
+    "price": "100–250 RP",
+    "desc": "Diseño de catálogo MOTORSPORT. Variante visual individual por color.",
+    "idx": 41
+  },
+  {
+    "name": "Ducati Panigale V4 S",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 0
+  },
+  {
+    "name": "MV Agusta F3 800",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 1
+  },
+  {
+    "name": "Kawasaki Ninja ZX-10R",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 2
+  },
+  {
+    "name": "Yamaha YZF-R1",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 3
+  },
+  {
+    "name": "BMW S1000RR",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 4
+  },
+  {
+    "name": "Aprilia RSV4 Factory",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 5
+  },
+  {
+    "name": "Ducati Streetfighter V4",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 6
+  },
+  {
+    "name": "Triumph Daytona 660",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 7
+  },
+  {
+    "name": "Honda CBR1000RR-R",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 8
+  },
+  {
+    "name": "KTM RC 390",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 9
+  },
+  {
+    "name": "Blue Apex",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 10
+  },
+  {
+    "name": "Redline R",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 11
+  },
+  {
+    "name": "Green Pulse",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 12
+  },
+  {
+    "name": "White Strike",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 13
+  },
+  {
+    "name": "Shadow Naked",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 14
+  },
+  {
+    "name": "Silver Touring",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 15
+  },
+  {
+    "name": "Blue Racer X",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 16
+  },
+  {
+    "name": "Red Fury",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 17
+  },
+  {
+    "name": "MS Lynx 250",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 18
+  },
+  {
+    "name": "MS Raze 600",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 19
+  },
+  {
+    "name": "MS Viper 900",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 20
+  },
+  {
+    "name": "MS Phantom RR",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 21
+  },
+  {
+    "name": "MS Comet 400",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 22
+  },
+  {
+    "name": "MS Aurora 750",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 23
+  },
+  {
+    "name": "MS Volt 500",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 24
+  },
+  {
+    "name": "MS Tempest 1000",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 25
+  },
+  {
+    "name": "MS Nova Street",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 26
+  },
+  {
+    "name": "MS Apex R",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 27
+  },
+  {
+    "name": "MS Eclipse 700",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 28
+  },
+  {
+    "name": "MS Falcon GT",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 29
+  },
+  {
+    "name": "MS Spectre 900",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 30
+  },
+  {
+    "name": "MS Pulse 650",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 31
+  },
+  {
+    "name": "MS Thunder RS",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 32
+  },
+  {
+    "name": "MS Orion 800",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 33
+  },
+  {
+    "name": "MS Drift 450",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 34
+  },
+  {
+    "name": "MS Valkyrie 1100",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 35
+  },
+  {
+    "name": "MS Nitro 300",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 36
+  },
+  {
+    "name": "MS Zenith RR",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 37
+  },
+  {
+    "name": "MS Raven 750",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 38
+  },
+  {
+    "name": "MS Solaris 600",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 39
+  },
+  {
+    "name": "MS Cyclone 900",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 40
+  },
+  {
+    "name": "MS Vector X",
+    "type": "bike",
+    "category": "MOTO",
+    "price": "100–300 RP",
+    "desc": "Motocicleta de catálogo; incluye casco coordinado.",
+    "idx": 41
+  },
+  {
+    "name": "Ducati Panigale V4 S • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 0
+  },
+  {
+    "name": "MV Agusta F3 800 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 1
+  },
+  {
+    "name": "Kawasaki Ninja ZX-10R • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 2
+  },
+  {
+    "name": "Yamaha YZF-R1 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 3
+  },
+  {
+    "name": "BMW S1000RR • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 4
+  },
+  {
+    "name": "Aprilia RSV4 Factory • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 5
+  },
+  {
+    "name": "Ducati Streetfighter V4 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 6
+  },
+  {
+    "name": "Triumph Daytona 660 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 7
+  },
+  {
+    "name": "Honda CBR1000RR-R • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 8
+  },
+  {
+    "name": "KTM RC 390 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 9
+  },
+  {
+    "name": "Blue Apex • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 10
+  },
+  {
+    "name": "Redline R • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 11
+  },
+  {
+    "name": "Green Pulse • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 12
+  },
+  {
+    "name": "White Strike • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 13
+  },
+  {
+    "name": "Shadow Naked • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 14
+  },
+  {
+    "name": "Silver Touring • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 15
+  },
+  {
+    "name": "Blue Racer X • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 16
+  },
+  {
+    "name": "Red Fury • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 17
+  },
+  {
+    "name": "MS Lynx 250 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 18
+  },
+  {
+    "name": "MS Raze 600 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 19
+  },
+  {
+    "name": "MS Viper 900 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 20
+  },
+  {
+    "name": "MS Phantom RR • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 21
+  },
+  {
+    "name": "MS Comet 400 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 22
+  },
+  {
+    "name": "MS Aurora 750 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 23
+  },
+  {
+    "name": "MS Volt 500 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 24
+  },
+  {
+    "name": "MS Tempest 1000 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 25
+  },
+  {
+    "name": "MS Nova Street • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 26
+  },
+  {
+    "name": "MS Apex R • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 27
+  },
+  {
+    "name": "MS Eclipse 700 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 28
+  },
+  {
+    "name": "MS Falcon GT • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 29
+  },
+  {
+    "name": "MS Spectre 900 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 30
+  },
+  {
+    "name": "MS Pulse 650 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 31
+  },
+  {
+    "name": "MS Thunder RS • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 32
+  },
+  {
+    "name": "MS Orion 800 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 33
+  },
+  {
+    "name": "MS Drift 450 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 34
+  },
+  {
+    "name": "MS Valkyrie 1100 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 35
+  },
+  {
+    "name": "MS Nitro 300 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 36
+  },
+  {
+    "name": "MS Zenith RR • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 37
+  },
+  {
+    "name": "MS Raven 750 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 38
+  },
+  {
+    "name": "MS Solaris 600 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 39
+  },
+  {
+    "name": "MS Cyclone 900 • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 40
+  },
+  {
+    "name": "MS Vector X • casco a juego",
+    "type": "helmet",
+    "category": "CASCO",
+    "price": "Incluido con la moto",
+    "desc": "Seis diseños de color coordinados con su motocicleta.",
+    "idx": 41
+  }
+]
