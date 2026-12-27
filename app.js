@@ -10,9 +10,22 @@ const money = n => `${Number(n || 0).toLocaleString("es-CO")} RP`;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function toast(message){const t=$("#toast");t.textContent=message;t.classList.remove("hidden");clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.add("hidden"),3500)}
 function rankFor(n){n=Number(n||0);if(n>=800)return "MASTER";if(n>=500)return "ELITE DRIVER";if(n>=250)return "PRO DRIVER";if(n>=100)return "AMATEUR";return "ROOKIE"}
-function imagePath(item){const n=String((item.idx ?? 0)+1).padStart(2,"0");return `./${item.type}-${n}.webp`}
-function categoryFor(item){if(item.type==="car")return item.idx>=30?"SUPERCAR":"CLASSIC CAR";if(item.type==="bike")return item.idx>=20?"HYPER BIKE":"SPORT BIKE";return "HELMET"}
-function renderCatalog(){
+function imagePath(item){
+  const n=String((item.idx ?? 0)+1).padStart(2,"0");
+
+  if(item.type==="bike" || item.type==="helmet"){
+    const modelName=item.name.replace(/\s*•\s*casco a juego$/i,"");
+    const slug=modelName.normalize("NFD")
+      .replace(/[\u0300-\u036f]/g,"")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g,"-")
+      .replace(/^-|-$/g,"");
+
+    return `./${item.type}_${n}_${slug}_azul.svg`;
+  }
+
+  return `./${item.type}-${n}.webp`;
+}
  const q=$("#catalogSearch").value.trim().toLowerCase(), type=$("#catalogType").value, cls=$("#catalogClass").value;
  const list=catalog.filter(x=>(type==="all"||x.type===type)&&(!q||x.name.toLowerCase().includes(q))&&(cls==="all"||categoryFor(x)===cls));
  $("#catalogCount").textContent=`${list.length} MODELOS`;
