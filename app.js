@@ -1,3 +1,4 @@
+```javascript
 /* MOTORSPORT — app.js
    Uses only the Supabase publishable key in the browser.
    Administrative operations are delegated to protected database RPCs. */
@@ -14,6 +15,7 @@
     session: null,
     profile: null,
     catalog: [],
+    catalogColors: {},
     pilots: [],
     authMode: "login",
     toastTimer: null
@@ -83,17 +85,53 @@
 
     if ($("#catalogCount")) $("#catalogCount").textContent = `${items.length} MODELOS`;
 
-    grid.innerHTML = items.map((item) => `
-      <article class="vehicle-card">
-        ${item.image_url
-          ? `<img src="${esc(item.image_url)}" alt="${esc(item.name)}" loading="lazy" onerror="this.outerHTML='<div class=&quot;placeholder&quot;>MOTORSPORT</div>'">`
-          : `<div class="placeholder">MOTORSPORT</div>`}
-        <h3>${esc(item.name)}</h3>
-        <p>${esc(item.description || "Modelo oficial del catálogo MOTORSPORT.")}</p>
-        <div class="meta"><span>${esc(categoryLabel(item.category))}</span><span>${moneyHTML(item.price_rp)}</span></div>
-        <button class="btn small request-buy" data-id="${esc(item.id)}" ${item.is_active ? "" : "disabled"}>SOLICITAR COMPRA</button>
-      </article>
-    `).join("") || '<p class="muted">No hay modelos que coincidan con la búsqueda.</p>';
+    const colorOptions = [
+      { key: "azul", label: "Azul", hex: "#168cff" },
+      { key: "blanco", label: "Blanco", hex: "#f4f4f4" },
+      { key: "negro", label: "Negro", hex: "#20242b" },
+      { key: "rojo", label: "Rojo", hex: "#e53945" },
+      { key: "rosado", label: "Rosado", hex: "#f08ab5" },
+      { key: "verde", label: "Verde", hex: "#35a86b" }
+    ];
+
+    grid.innerHTML = items.map((item) => {
+      const supportsColors = /_azul\.svg$/i.test(item.image_url || "") &&
+        ["sport_bike", "hyper_bike", "helmet"].includes(String(item.category || "").toLowerCase());
+      const selectedColor = supportsColors
+        ? (state.catalogColors[item.id] || "azul")
+        : null;
+      const imageUrl = supportsColors
+        ? item.image_url.replace(/_azul\.svg$/i, `_${selectedColor}.svg`)
+        : item.image_url;
+
+      return `
+        <article class="vehicle-card">
+          ${imageUrl
+            ? `<img src="${esc(imageUrl)}" alt="${esc(item.name)}" loading="lazy" onerror="this.outerHTML='<div class=&quot;placeholder&quot;>MOTORSPORT</div>'">`
+            : `<div class="placeholder">MOTORSPORT</div>`}
+          ${supportsColors ? `
+            <div class="catalog-colors" role="group" aria-label="Elegir color para ${esc(item.name)}"
+              style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px;">
+              ${colorOptions.map((color) => `
+                <button type="button"
+                  class="catalog-color"
+                  data-id="${esc(item.id)}"
+                  data-color="${color.key}"
+                  aria-label="Color ${color.label}"
+                  aria-pressed="${selectedColor === color.key}"
+                  title="${color.label}"
+                  style="width:25px;height:25px;border-radius:50%;padding:0;border:2px solid ${selectedColor === color.key ? "#168cff" : "#777"};background:${color.hex};box-shadow:${selectedColor === color.key ? "0 0 0 2px rgba(22,140,255,.25)" : "none"};cursor:pointer;">
+                </button>
+              `).join("")}
+            </div>
+          ` : ""}
+          <h3>${esc(item.name)}</h3>
+          <p>${esc(item.description || "Modelo oficial del catálogo MOTORSPORT.")}</p>
+          <div class="meta"><span>${esc(categoryLabel(item.category))}</span><span>${moneyHTML(item.price_rp)}</span></div>
+          <button class="btn small request-buy" data-id="${esc(item.id)}" ${item.is_active ? "" : "disabled"}>SOLICITAR COMPRA</button>
+        </article>
+      `;
+    }).join("") || '<p class="muted">No hay modelos que coincidan con la búsqueda.</p>';
   }
 
   async function loadCatalog() {
@@ -150,19 +188,6 @@
       : "¿Ya tienes cuenta? Inicia sesión";
     $("#authMessage").textContent = "";
   }
-     function closeAuth() { $("#authModal")?.classList.add("hidden"); }
-
-  function setAuthMode(mode) {
-    state.authMode = mode;
-    $("#authTitle").textContent = mode === "login" ? "INGRESAR" : "CREAR CUENTA";
-    $("#authSubmit").textContent = mode === "login" ? "INGRESAR" : "REGISTRARME";
-    $("#displayNameLabel").classList.toggle("hidden", mode === "login");
-    $("#switchAuth").textContent = mode === "login"
-      ? "¿No tienes cuenta? Regístrate"
-      : "¿Ya tienes cuenta? Inicia sesión";
-    $("#authMessage").textContent = "";
-  }
-
   async function refreshSession() {
     const { data, error } = await db.auth.getSession();
     if (error) console.error("getSession:", error);
@@ -357,7 +382,7 @@
       </div>
     `).join("") || "Sin solicitudes de personalización.";
   }
-     // EDITAR NOMBRE DE UN INTEGRANTE
+  // EDITAR NOMBRE DE UN INTEGRANTE
   $("#memberSelect").addEventListener("change", () => {
     const pilot = state.pilots.find(
       (item) => item.pilot_id === $("#memberSelect").value
@@ -500,6 +525,20 @@
 
   // ACCIONES DEL ADMINISTRADOR Y DEL PILOTO
   document.addEventListener("click", async (event) => {
+    const colorButton = event.target.closest(".catalog-color");
+
+    if (colorButton) {
+      const itemId = colorButton.dataset.id;
+      const color = colorButton.dataset.color;
+      const allowedColors = ["azul", "blanco", "negro", "rojo", "rosado", "verde"];
+
+      if (itemId && allowedColors.includes(color)) {
+        state.catalogColors[itemId] = color;
+        renderCatalog();
+      }
+      return;
+    }
+
     const buyButton = event.target.closest(".request-buy");
 
     if (buyButton) {
@@ -585,8 +624,7 @@
       await refreshSession();
       return;
     }
-
-    const rejectCustomButton = event.target.closest(".custom-reject");
+         const rejectCustomButton = event.target.closest(".custom-reject");
 
     if (rejectCustomButton) {
       if (state.profile?.role !== "admin") {
@@ -663,7 +701,8 @@
       await loadMyRequests();
     }
   });
-     // AUTENTICACIÓN
+
+  // AUTENTICACIÓN
   $("#authOpen").addEventListener("click", openAuth);
   $("#authClose").addEventListener("click", closeAuth);
 
